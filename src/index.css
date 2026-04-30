@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body{
+    --tw-bg-opacity: 1;
+    background-color:rgb(214, 187, 247);
+  @apply bg-violet-400;
+
+  background-image: radial-gradient(rgba(155, 83, 255, 0.827) 1px, transparent 2px);
+  background-size: 20px 20px;
+}
+
